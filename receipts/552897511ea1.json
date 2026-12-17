@@ -1,0 +1,14 @@
+{
+  "contract": "552897511ea1f6b4601f241dcdfeecec2ffc08015a82be3258ae402b6d5e201a",
+  "result": "failed",
+  "evidence": [
+    {
+      "at": null,
+      "field": "thread.sworn-proof",
+      "value": null,
+      "expected": "70a257ce"
+    }
+  ],
+  "payment": null,
+  "watcher": "sworn-watcher v0.2"
+}
